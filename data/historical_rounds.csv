@@ -1,0 +1,13 @@
+round_id,round_title,subspecialty,clinical_decision_theme,round_format,open_rate,contribution_rate,shares,reactivated_users,external_invites_sent,external_invite_conversion,four_week_retained_invited_users,launch_date
+RND-001,Incidental aneurysm: treat or monitor?,Cerebrovascular,Aneurysm management,Focused gray-zone decision,0.68,0.31,18,9,22,0.27,5,2026-03-08
+RND-002,AVM staged treatment debate,Cerebrovascular,Treatment sequencing,Case comparison,0.61,0.24,11,6,16,0.19,3,2026-03-15
+RND-003,Monthly cerebrovascular research roundup,Cerebrovascular,Literature update,Broad research roundup,0.37,0.08,3,1,18,0.04,0,2026-03-22
+RND-004,Awake mapping threshold discussion,Neuro-oncology,Awake mapping,Focused gray-zone decision,0.65,0.29,14,8,20,0.24,4,2026-03-29
+RND-005,Recurrent glioma repeat resection,Neuro-oncology,Recurrent glioma,Case comparison,0.58,0.22,9,5,15,0.17,2,2026-04-05
+RND-006,Neuro-oncology trial digest,Neuro-oncology,Research digest,Broad research roundup,0.41,0.09,2,1,12,0.08,0,2026-04-12
+RND-007,Revision spine decision triggers,Spine,Revision surgery,Decision framework discussion,0.5,0.16,6,4,12,0.1,1,2026-04-19
+RND-008,Pediatric hydrocephalus case selection,Pediatric,Hydrocephalus,Focused gray-zone decision,0.54,0.19,7,4,10,0.16,2,2026-04-26
+RND-009,DBS programming practice variation,Functional,Neuromodulation,Panel prompt,0.47,0.15,5,2,9,0.11,1,2026-05-03
+RND-010,Trauma triage weekend scenario,Trauma,TBI triage,Case comparison,0.43,0.12,4,3,11,0.09,1,2026-05-10
+RND-011,Peripheral nerve literature scan,Peripheral nerve,Research digest,Broad research roundup,0.31,0.05,1,0,8,0.0,0,2026-05-17
+RND-012,Skull base combined approach planning,Skull base,Combined approach,Focused gray-zone decision,0.52,0.18,6,4,13,0.15,2,2026-05-24

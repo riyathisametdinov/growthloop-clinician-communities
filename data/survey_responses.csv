@@ -1,0 +1,41 @@
+respondent_id,subspecialty,engagement_status,desired_discussion_topics,preferred_format,reason_for_returning,reason_for_lapsing,interest_in_gray_zone_discussions,willingness_to_contribute,willingness_to_join_live_event
+SRV-0001,Cerebrovascular,Lapsed,ischemic stroke; vascular malformation,Panel prompt,A narrowly relevant Round with known contributors,Too broad,9,9,5
+SRV-0002,Cerebrovascular,Lapsed,aneurysm; AVM,Focused gray-zone decision,A narrowly relevant Round with known contributors,Missed weekly habit,8,6,5
+SRV-0003,Cerebrovascular,Lapsed,vascular malformation; bypass,Panel prompt,A narrowly relevant Round with known contributors,Not enough subspecialty depth,9,8,4
+SRV-0004,Cerebrovascular,Lapsed,endovascular; ischemic stroke,Focused gray-zone decision,A narrowly relevant Round with known contributors,Too broad,8,6,6
+SRV-0005,Cerebrovascular,Lapsed,aneurysm; endovascular,Focused gray-zone decision,A narrowly relevant Round with known contributors,Not enough subspecialty depth,10,6,7
+SRV-0006,Cerebrovascular,Lapsed,AVM; vascular malformation,Focused gray-zone decision,A narrowly relevant Round with known contributors,Not enough subspecialty depth,9,6,4
+SRV-0007,Cerebrovascular,Lapsed,vascular malformation; aneurysm,Panel prompt,A narrowly relevant Round with known contributors,Missed weekly habit,9,8,7
+SRV-0008,Cerebrovascular,Lapsed,ischemic stroke; vascular malformation,Focused gray-zone decision,A narrowly relevant Round with known contributors,Too broad,10,9,6
+SRV-0009,Neuro-oncology,Active,tumor board; awake mapping,Focused gray-zone decision,Specific unresolved decision with peers,,9,6,8
+SRV-0010,Neuro-oncology,Lapsed,tumor board; repeat resection,Focused gray-zone decision,A narrowly relevant Round with known contributors,Not enough subspecialty depth,8,8,6
+SRV-0011,Neuro-oncology,Active,awake mapping; repeat resection,Panel prompt,Specific unresolved decision with peers,,8,9,4
+SRV-0012,Neuro-oncology,Lapsed,glioma; awake mapping,Focused gray-zone decision,A narrowly relevant Round with known contributors,Missed weekly habit,8,8,4
+SRV-0013,Neuro-oncology,Lapsed,glioma; language mapping,Case comparison,A narrowly relevant Round with known contributors,Not enough subspecialty depth,9,7,4
+SRV-0014,Neuro-oncology,Lapsed,meningioma; tumor board,Focused gray-zone decision,A narrowly relevant Round with known contributors,Missed weekly habit,9,9,4
+SRV-0015,Neuro-oncology,Lapsed,meningioma; tumor board,Case comparison,A narrowly relevant Round with known contributors,Not enough subspecialty depth,9,9,4
+SRV-0016,Neuro-oncology,Lapsed,tumor board; awake mapping,Focused gray-zone decision,A narrowly relevant Round with known contributors,Missed weekly habit,9,6,7
+SRV-0017,Spine,Lapsed,spondylolisthesis; deformity,Case comparison,A narrowly relevant Round with known contributors,Missed weekly habit,8,8,8
+SRV-0018,Spine,Active,deformity; minimally invasive spine,Panel prompt,Specific unresolved decision with peers,,8,3,8
+SRV-0019,Spine,Lapsed,minimally invasive spine; spondylolisthesis,Case comparison,A narrowly relevant Round with known contributors,Too broad,7,5,8
+SRV-0020,Spine,Lapsed,revision surgery; spondylolisthesis,Focused gray-zone decision,A narrowly relevant Round with known contributors,Too broad,4,6,7
+SRV-0021,Pediatric,Lapsed,craniosynostosis; epilepsy surgery,Focused gray-zone decision,A narrowly relevant Round with known contributors,Missed weekly habit,8,6,6
+SRV-0022,Pediatric,Active,epilepsy surgery; craniosynostosis,Panel prompt,Specific unresolved decision with peers,,7,4,5
+SRV-0023,Pediatric,Active,hydrocephalus; epilepsy surgery,Case comparison,Specific unresolved decision with peers,,4,5,7
+SRV-0024,Pediatric,Lapsed,craniosynostosis; hydrocephalus,Case comparison,A narrowly relevant Round with known contributors,Missed weekly habit,6,5,4
+SRV-0025,Functional,Active,DBS; epilepsy,Focused gray-zone decision,Specific unresolved decision with peers,,5,3,5
+SRV-0026,Functional,Active,neuromodulation; movement disorders,Case comparison,Specific unresolved decision with peers,,5,4,8
+SRV-0027,Functional,Active,movement disorders; pain,Case comparison,Specific unresolved decision with peers,,7,4,7
+SRV-0028,Functional,Lapsed,neuromodulation; pain,Case comparison,A narrowly relevant Round with known contributors,Not enough subspecialty depth,6,6,7
+SRV-0029,Trauma,Lapsed,spine trauma; TBI,Panel prompt,A narrowly relevant Round with known contributors,Not enough subspecialty depth,8,8,5
+SRV-0030,Trauma,Active,ICU; TBI,Case comparison,Specific unresolved decision with peers,,8,9,7
+SRV-0031,Trauma,Active,ICU; spine trauma,Focused gray-zone decision,Specific unresolved decision with peers,,6,4,8
+SRV-0032,Trauma,Active,decompressive craniectomy; triage,Panel prompt,Specific unresolved decision with peers,,7,5,7
+SRV-0033,Peripheral nerve,Active,pain; nerve repair,Case comparison,Specific unresolved decision with peers,,8,7,8
+SRV-0034,Peripheral nerve,Active,entrapment; brachial plexus,Focused gray-zone decision,Specific unresolved decision with peers,,8,3,4
+SRV-0035,Peripheral nerve,Lapsed,nerve repair; brachial plexus,Case comparison,A narrowly relevant Round with known contributors,Not enough subspecialty depth,6,4,8
+SRV-0036,Peripheral nerve,Lapsed,nerve repair; pain,Focused gray-zone decision,A narrowly relevant Round with known contributors,Too broad,5,6,4
+SRV-0037,Skull base,Lapsed,meningioma; pituitary,Focused gray-zone decision,A narrowly relevant Round with known contributors,Too broad,6,6,4
+SRV-0038,Skull base,Active,cranial nerves; meningioma,Panel prompt,Specific unresolved decision with peers,,6,3,7
+SRV-0039,Skull base,Active,endoscopic skull base; pituitary,Focused gray-zone decision,Specific unresolved decision with peers,,8,7,4
+SRV-0040,Skull base,Lapsed,acoustic neuroma; meningioma,Panel prompt,A narrowly relevant Round with known contributors,Not enough subspecialty depth,6,6,8

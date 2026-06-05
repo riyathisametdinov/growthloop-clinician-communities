@@ -1,0 +1,251 @@
+physician_id,name,institution,subspecialty,practice_setting,join_date,last_active_date,active_weeks_last_4,rounds_opened_last_4,contributions_last_4,shares_last_4,follows_last_4,referral_source,expertise_tags,survey_interest_score,willing_to_advise,willing_to_nominate_peer
+PHY-0001,Dr. Noah Kapoor 1,Lakefront Neuroscience Institute,Cerebrovascular,Private practice,2026-04-06,2026-04-30,0,0,0,0,0,Peer nomination,AVM; vascular malformation; aneurysm,9,False,False
+PHY-0002,Dr. Sam Williams 2,Midtown University Hospital,Cerebrovascular,Hybrid academic-community,2026-04-12,2026-05-23,1,1,5,0,3,Founding invite,aneurysm; AVM; bypass,10,False,True
+PHY-0003,Dr. Elena Shah 3,Riverside Brain and Spine,Cerebrovascular,Private practice,2026-04-10,2026-05-14,2,6,0,0,5,Founding invite,aneurysm; bypass; vascular malformation,9,False,True
+PHY-0004,Dr. Jamie Santos 4,Riverside Brain and Spine,Cerebrovascular,Community,2026-04-29,2026-05-11,2,6,4,1,4,Peer nomination,endovascular; AVM; vascular malformation,9,True,True
+PHY-0005,Dr. Cameron Williams 5,Lakefront Neuroscience Institute,Cerebrovascular,Hybrid academic-community,2026-04-13,2026-05-24,0,1,0,1,3,Institution champion,AVM; aneurysm; endovascular,9,False,False
+PHY-0006,Dr. Priya Thomas 6,Lakefront Neuroscience Institute,Cerebrovascular,Academic,2026-04-26,2026-05-19,1,2,0,0,6,Institution champion,endovascular; AVM; ischemic stroke,9,False,False
+PHY-0007,Dr. Leah Garcia 7,Lakefront Neuroscience Institute,Cerebrovascular,Community,2026-04-06,2026-05-14,1,2,0,1,0,Conference list,aneurysm; vascular malformation; endovascular,10,False,True
+PHY-0008,Dr. Nina Patel 8,Lakefront Neuroscience Institute,Cerebrovascular,Community,2026-04-14,2026-03-23,0,1,2,0,1,Founding invite,ischemic stroke; aneurysm; endovascular,8,True,False
+PHY-0009,Dr. Reese Lopez 9,Frontier Trauma Center,Cerebrovascular,Children's hospital,2026-04-20,2026-05-27,4,6,0,0,5,Conference list,vascular malformation; bypass; AVM,7,False,False
+PHY-0010,Dr. Marcus Nguyen 10,Northview Medical Center,Cerebrovascular,Academic,2026-04-30,2026-05-31,2,3,3,0,0,Conference list,ischemic stroke; vascular malformation; AVM,10,True,True
+PHY-0011,Dr. Nina Singh 11,Crescent Health,Cerebrovascular,Academic,2026-04-27,2026-03-19,0,5,0,1,2,Institution champion,ischemic stroke; bypass; AVM,7,True,False
+PHY-0012,Dr. Elena Brown 12,Midtown University Hospital,Cerebrovascular,Children's hospital,2026-04-22,2026-05-18,0,2,3,3,1,Founding invite,AVM; vascular malformation; ischemic stroke,10,False,False
+PHY-0013,Dr. Casey Singh 13,Piedmont Neurosurgical Associates,Cerebrovascular,Children's hospital,2026-04-20,2026-05-14,2,5,0,0,1,Institution champion,aneurysm; vascular malformation; AVM,10,False,False
+PHY-0014,Dr. Drew Shah 14,Crescent Health,Cerebrovascular,Academic,2026-03-30,2026-05-06,4,4,0,1,0,Founding invite,ischemic stroke; bypass; AVM,9,False,False
+PHY-0015,Dr. Noah Nguyen 15,Harborview Specialty Group,Cerebrovascular,Academic,2026-04-18,2026-05-21,0,4,5,0,4,Founding invite,AVM; aneurysm; ischemic stroke,7,False,False
+PHY-0016,Dr. Sam Rivera 16,Northview Medical Center,Cerebrovascular,Children's hospital,2026-04-27,2026-05-19,4,4,3,1,4,Conference list,AVM; endovascular; bypass,9,True,True
+PHY-0017,Dr. Noah Kapoor 17,Summit Regional,Cerebrovascular,Academic,2026-04-25,2026-05-17,2,4,2,0,0,Peer nomination,ischemic stroke; endovascular; aneurysm,8,False,True
+PHY-0018,Dr. Reese Chen 18,Northview Medical Center,Cerebrovascular,Community,2026-04-25,2026-05-23,1,6,0,1,1,Institution champion,aneurysm; vascular malformation; bypass,10,False,False
+PHY-0019,Dr. Jamie Wilson 19,Great Lakes Children's Hospital,Cerebrovascular,Hybrid academic-community,2026-04-06,2026-05-09,2,3,0,0,2,Conference list,AVM; ischemic stroke; aneurysm,10,False,False
+PHY-0020,Dr. Quinn Kim 20,Midtown University Hospital,Cerebrovascular,Children's hospital,2026-05-02,2026-05-20,2,3,0,1,6,Institution champion,ischemic stroke; bypass; AVM,8,False,False
+PHY-0021,Dr. Drew Brown 21,Pacific Academic Medical Center,Cerebrovascular,Community,2026-04-19,2026-05-19,1,2,1,0,5,Peer nomination,aneurysm; bypass; AVM,8,True,False
+PHY-0022,Dr. Casey Wilson 22,Summit Regional,Cerebrovascular,Academic,2026-04-27,2026-05-21,4,6,5,3,2,Conference list,aneurysm; vascular malformation; endovascular,9,False,False
+PHY-0023,Dr. Jamie Singh 23,Lakefront Neuroscience Institute,Cerebrovascular,Community,2026-04-13,2026-05-09,4,6,1,0,5,Conference list,bypass; aneurysm; AVM,7,True,False
+PHY-0024,Dr. Cameron Kapoor 24,Northview Medical Center,Cerebrovascular,Community,2026-04-15,2026-05-19,2,3,0,1,6,Conference list,vascular malformation; AVM; endovascular,9,False,False
+PHY-0025,Dr. Alex Lopez 25,Riverside Brain and Spine,Cerebrovascular,Private practice,2026-04-12,2026-05-06,3,3,0,0,5,Conference list,vascular malformation; AVM; aneurysm,9,True,False
+PHY-0026,Dr. Nina Haddad 26,Crescent Health,Cerebrovascular,Hybrid academic-community,2026-05-03,2026-05-11,2,2,0,1,1,Peer nomination,ischemic stroke; AVM; bypass,9,False,False
+PHY-0027,Dr. Maya Ahmed 27,South Bay Medical School,Cerebrovascular,Private practice,2026-04-06,2026-05-17,4,6,1,3,1,Institution champion,AVM; bypass; endovascular,7,False,True
+PHY-0028,Dr. Quinn Williams 28,Pacific Academic Medical Center,Cerebrovascular,Community,2026-03-30,2026-05-23,1,1,0,0,1,Peer nomination,bypass; aneurysm; endovascular,9,False,False
+PHY-0029,Dr. Rowan Haddad 29,Frontier Trauma Center,Cerebrovascular,Academic,2026-04-09,2026-05-17,3,6,5,0,2,Conference list,bypass; aneurysm; AVM,9,False,True
+PHY-0030,Dr. Cameron Garcia 30,Riverside Brain and Spine,Cerebrovascular,Children's hospital,2026-04-23,2026-04-27,0,6,0,1,1,Founding invite,bypass; vascular malformation; aneurysm,7,False,False
+PHY-0031,Dr. Reese Haddad 31,Pacific Academic Medical Center,Cerebrovascular,Hybrid academic-community,2026-04-04,2026-05-14,0,2,0,1,6,Institution champion,bypass; AVM; aneurysm,8,False,False
+PHY-0032,Dr. Avery Nguyen 32,Crescent Health,Cerebrovascular,Academic,2026-04-24,2026-05-20,4,4,0,0,3,Founding invite,AVM; aneurysm; ischemic stroke,10,False,False
+PHY-0033,Dr. Alex Johnson 33,Frontier Trauma Center,Cerebrovascular,Academic,2026-04-14,2026-05-08,1,5,5,3,3,Peer nomination,vascular malformation; aneurysm; AVM,10,False,True
+PHY-0034,Dr. Noah Miller 34,Lakefront Neuroscience Institute,Cerebrovascular,Private practice,2026-04-12,2026-03-20,0,0,0,1,6,Institution champion,aneurysm; endovascular; bypass,9,True,False
+PHY-0035,Dr. Owen Kapoor 35,Piedmont Neurosurgical Associates,Cerebrovascular,Children's hospital,2026-04-06,2026-05-18,1,6,0,1,2,Peer nomination,AVM; ischemic stroke; endovascular,9,False,False
+PHY-0036,Dr. Casey Thomas 36,Crescent Health,Cerebrovascular,Community,2026-04-17,2026-05-21,4,5,0,1,4,Conference list,aneurysm; bypass; endovascular,8,False,False
+PHY-0037,Dr. Leah Thomas 37,Piedmont Neurosurgical Associates,Cerebrovascular,Academic,2026-04-28,2026-05-16,2,4,0,0,3,Peer nomination,ischemic stroke; AVM; bypass,8,False,False
+PHY-0038,Dr. Alex Williams 38,Crescent Health,Cerebrovascular,Academic,2026-04-21,2026-05-20,4,5,0,0,5,Peer nomination,vascular malformation; bypass; endovascular,10,False,False
+PHY-0039,Dr. Drew Shah 39,Crescent Health,Neuro-oncology,Community,2026-04-22,2026-05-15,4,5,0,0,5,Peer nomination,repeat resection; tumor board; glioma,8,False,False
+PHY-0040,Dr. Maya Garcia 40,Midtown University Hospital,Neuro-oncology,Academic,2026-04-17,2026-05-13,3,6,1,0,6,Founding invite,tumor board; meningioma; repeat resection,10,False,True
+PHY-0041,Dr. Elena Singh 41,Frontier Trauma Center,Neuro-oncology,Private practice,2026-04-19,2026-04-23,0,6,5,3,3,Institution champion,glioma; awake mapping; language mapping,8,False,False
+PHY-0042,Dr. Casey Nguyen 42,Midtown University Hospital,Neuro-oncology,Private practice,2026-04-29,2026-05-11,4,4,2,0,3,Institution champion,awake mapping; tumor board; glioma,10,False,False
+PHY-0043,Dr. Reese Lee 43,Frontier Trauma Center,Neuro-oncology,Hybrid academic-community,2026-04-06,2026-05-09,3,3,0,0,5,Peer nomination,meningioma; glioma; awake mapping,10,True,False
+PHY-0044,Dr. Iris Shah 44,South Bay Medical School,Neuro-oncology,Children's hospital,2026-04-16,2026-05-22,4,6,0,1,3,Founding invite,meningioma; glioma; language mapping,7,False,False
+PHY-0045,Dr. Noah Williams 45,Frontier Trauma Center,Neuro-oncology,Academic,2026-04-22,2026-05-10,1,4,2,3,2,Peer nomination,repeat resection; language mapping; glioma,10,False,False
+PHY-0046,Dr. Iris Thomas 46,Summit Regional,Neuro-oncology,Children's hospital,2026-03-29,2026-05-04,3,3,1,3,0,Conference list,awake mapping; tumor board; meningioma,8,True,True
+PHY-0047,Dr. Drew Lopez 47,Pacific Academic Medical Center,Neuro-oncology,Private practice,2026-04-02,2026-03-23,0,5,0,1,6,Founding invite,meningioma; language mapping; glioma,9,False,False
+PHY-0048,Dr. Elena Patel 48,Great Lakes Children's Hospital,Neuro-oncology,Children's hospital,2026-04-28,2026-05-01,0,1,5,0,3,Founding invite,language mapping; awake mapping; tumor board,10,False,True
+PHY-0049,Dr. Quinn Brown 49,Great Lakes Children's Hospital,Neuro-oncology,Hybrid academic-community,2026-04-09,2026-05-23,1,2,0,0,6,Founding invite,meningioma; language mapping; repeat resection,8,False,False
+PHY-0050,Dr. Riley Brown 50,Great Lakes Children's Hospital,Neuro-oncology,Children's hospital,2026-04-11,2026-05-05,2,4,3,3,3,Conference list,repeat resection; language mapping; meningioma,10,False,False
+PHY-0051,Dr. Cameron Roberts 51,Riverside Brain and Spine,Neuro-oncology,Hybrid academic-community,2026-04-02,2026-05-30,3,3,4,1,4,Conference list,tumor board; meningioma; repeat resection,10,False,False
+PHY-0052,Dr. Owen Haddad 52,Riverside Brain and Spine,Neuro-oncology,Academic,2026-04-12,2026-05-29,4,6,2,3,2,Institution champion,meningioma; tumor board; repeat resection,7,False,True
+PHY-0053,Dr. Morgan Lee 53,South Bay Medical School,Neuro-oncology,Academic,2026-04-05,2026-05-22,4,4,0,1,0,Founding invite,awake mapping; glioma; meningioma,8,False,False
+PHY-0054,Dr. Taylor Ahmed 54,Harborview Specialty Group,Neuro-oncology,Private practice,2026-04-18,2026-05-06,3,6,0,0,1,Institution champion,awake mapping; language mapping; repeat resection,9,False,False
+PHY-0055,Dr. Maya Miller 55,Frontier Trauma Center,Neuro-oncology,Community,2026-04-06,2026-05-10,1,6,0,1,3,Conference list,repeat resection; awake mapping; glioma,9,False,False
+PHY-0056,Dr. Avery Wilson 56,Riverside Brain and Spine,Neuro-oncology,Academic,2026-04-02,2026-05-22,1,3,0,0,4,Conference list,glioma; meningioma; tumor board,9,False,False
+PHY-0057,Dr. Alex Brown 57,Northview Medical Center,Neuro-oncology,Private practice,2026-04-10,2026-05-10,4,6,0,0,0,Conference list,awake mapping; glioma; repeat resection,8,False,False
+PHY-0058,Dr. Alex Garcia 58,Lakefront Neuroscience Institute,Neuro-oncology,Children's hospital,2026-04-29,2026-05-23,1,2,0,0,6,Institution champion,awake mapping; tumor board; meningioma,9,False,False
+PHY-0059,Dr. Marcus Haddad 59,Riverside Brain and Spine,Neuro-oncology,Community,2026-04-27,2026-05-28,3,4,5,3,0,Conference list,meningioma; tumor board; repeat resection,9,True,False
+PHY-0060,Dr. Alex Thomas 60,Lakefront Neuroscience Institute,Neuro-oncology,Academic,2026-04-18,2026-05-28,1,5,0,0,3,Institution champion,awake mapping; glioma; repeat resection,8,False,False
+PHY-0061,Dr. Nina Ahmed 61,Harborview Specialty Group,Neuro-oncology,Community,2026-05-01,2026-05-08,1,6,0,1,1,Institution champion,awake mapping; meningioma; glioma,8,False,False
+PHY-0062,Dr. Taylor Roberts 62,Crescent Health,Neuro-oncology,Private practice,2026-05-02,2026-05-23,4,4,4,2,1,Peer nomination,awake mapping; glioma; meningioma,9,False,True
+PHY-0063,Dr. Reese Okafor 63,Midtown University Hospital,Neuro-oncology,Private practice,2026-04-17,2026-05-02,0,6,0,0,0,Founding invite,tumor board; awake mapping; glioma,9,False,False
+PHY-0064,Dr. Maya Miller 64,Great Lakes Children's Hospital,Neuro-oncology,Private practice,2026-04-27,2026-05-15,3,6,4,1,4,Founding invite,glioma; language mapping; meningioma,9,False,False
+PHY-0065,Dr. Rowan Roberts 65,Lakefront Neuroscience Institute,Neuro-oncology,Children's hospital,2026-04-05,2026-05-31,1,1,0,0,2,Peer nomination,glioma; meningioma; repeat resection,9,False,False
+PHY-0066,Dr. Morgan Johnson 66,Riverside Brain and Spine,Neuro-oncology,Private practice,2026-04-20,2026-05-17,4,5,0,1,1,Institution champion,repeat resection; language mapping; meningioma,9,False,False
+PHY-0067,Dr. Noah Thomas 67,Lakefront Neuroscience Institute,Neuro-oncology,Academic,2026-04-28,2026-05-10,2,2,3,3,0,Conference list,tumor board; language mapping; awake mapping,9,False,False
+PHY-0068,Dr. Alex Ahmed 68,Summit Regional,Neuro-oncology,Community,2026-04-27,2026-05-04,2,6,0,0,1,Institution champion,language mapping; meningioma; glioma,7,False,True
+PHY-0069,Dr. Owen Roberts 69,South Bay Medical School,Neuro-oncology,Community,2026-05-02,2026-05-13,1,2,3,2,5,Conference list,awake mapping; meningioma; glioma,9,True,True
+PHY-0070,Dr. Cameron Singh 70,Piedmont Neurosurgical Associates,Neuro-oncology,Community,2026-04-23,2026-05-20,0,2,1,2,5,Conference list,language mapping; repeat resection; awake mapping,8,False,False
+PHY-0071,Dr. Maya Roberts 71,Harborview Specialty Group,Neuro-oncology,Children's hospital,2026-04-05,2026-05-30,2,5,5,2,1,Founding invite,language mapping; glioma; tumor board,8,False,False
+PHY-0072,Dr. Alex Santos 72,Midtown University Hospital,Neuro-oncology,Community,2026-04-15,2026-05-12,3,5,4,0,0,Institution champion,glioma; language mapping; awake mapping,9,False,True
+PHY-0073,Dr. Cameron Chen 73,Harborview Specialty Group,Neuro-oncology,Academic,2026-04-04,2026-05-05,4,4,5,2,4,Institution champion,language mapping; tumor board; glioma,7,False,True
+PHY-0074,Dr. Rowan Johnson 74,Crescent Health,Neuro-oncology,Children's hospital,2026-04-08,2026-05-17,3,3,5,3,6,Conference list,language mapping; tumor board; glioma,8,False,True
+PHY-0075,Dr. Jamie Lee 75,Midtown University Hospital,Spine,Hybrid academic-community,2026-04-27,2026-05-17,0,1,0,1,1,Peer nomination,navigation; minimally invasive spine; spondylolisthesis,5,False,False
+PHY-0076,Dr. Marcus Lee 76,Riverside Brain and Spine,Spine,Private practice,2026-04-13,2026-05-13,1,6,0,1,1,Institution champion,navigation; spondylolisthesis; revision surgery,5,True,False
+PHY-0077,Dr. Maya Brown 77,Northview Medical Center,Spine,Academic,2026-04-10,2026-05-20,1,3,0,0,5,Founding invite,navigation; deformity; minimally invasive spine,5,False,False
+PHY-0078,Dr. Nina Lopez 78,Midtown University Hospital,Spine,Academic,2026-04-05,2026-03-19,0,0,0,1,5,Founding invite,minimally invasive spine; revision surgery; spondylolisthesis,5,False,False
+PHY-0079,Dr. Jamie Shah 79,Harborview Specialty Group,Spine,Children's hospital,2026-04-12,2026-05-15,3,3,0,1,0,Conference list,navigation; minimally invasive spine; spondylolisthesis,8,False,False
+PHY-0080,Dr. Leah Roberts 80,Harborview Specialty Group,Spine,Hybrid academic-community,2026-04-28,2026-03-18,0,2,0,1,5,Conference list,minimally invasive spine; revision surgery; navigation,7,False,False
+PHY-0081,Dr. Jamie Shah 81,Midtown University Hospital,Spine,Hybrid academic-community,2026-04-12,2026-04-07,0,6,0,1,1,Peer nomination,navigation; revision surgery; deformity,7,False,False
+PHY-0082,Dr. Casey Kim 82,South Bay Medical School,Spine,Private practice,2026-04-23,2026-05-15,0,5,0,1,0,Institution champion,navigation; spondylolisthesis; deformity,6,False,False
+PHY-0083,Dr. Quinn Shah 83,Piedmont Neurosurgical Associates,Spine,Hybrid academic-community,2026-04-10,2026-05-06,1,6,0,1,3,Conference list,spondylolisthesis; minimally invasive spine; revision surgery,7,False,False
+PHY-0084,Dr. Morgan Lopez 84,Lakefront Neuroscience Institute,Spine,Community,2026-04-28,2026-05-30,4,4,3,2,3,Peer nomination,spondylolisthesis; revision surgery; navigation,5,False,True
+PHY-0085,Dr. Priya Miller 85,Crescent Health,Spine,Children's hospital,2026-04-28,2026-05-31,1,3,0,0,0,Conference list,spondylolisthesis; deformity; minimally invasive spine,8,False,False
+PHY-0086,Dr. Owen Patel 86,Lakefront Neuroscience Institute,Spine,Academic,2026-04-17,2026-05-16,3,4,0,0,4,Institution champion,minimally invasive spine; spondylolisthesis; navigation,5,True,False
+PHY-0087,Dr. Owen Kapoor 87,Northview Medical Center,Spine,Private practice,2026-04-18,2026-04-03,0,5,0,0,2,Institution champion,deformity; navigation; minimally invasive spine,7,False,False
+PHY-0088,Dr. Nina Chen 88,Riverside Brain and Spine,Spine,Children's hospital,2026-04-10,2026-05-14,1,3,5,0,2,Founding invite,navigation; deformity; minimally invasive spine,6,False,False
+PHY-0089,Dr. Maya Thomas 89,Riverside Brain and Spine,Spine,Hybrid academic-community,2026-04-25,2026-05-14,1,1,3,3,0,Conference list,revision surgery; minimally invasive spine; navigation,7,False,True
+PHY-0090,Dr. Leah Santos 90,Summit Regional,Spine,Community,2026-04-30,2026-05-14,1,6,0,1,2,Founding invite,spondylolisthesis; revision surgery; deformity,8,False,False
+PHY-0091,Dr. Iris Thomas 91,Pacific Academic Medical Center,Spine,Private practice,2026-04-16,2026-05-19,1,1,0,1,0,Institution champion,revision surgery; minimally invasive spine; spondylolisthesis,5,False,False
+PHY-0092,Dr. Iris Brown 92,Pacific Academic Medical Center,Spine,Children's hospital,2026-05-01,2026-05-17,4,6,0,1,4,Institution champion,navigation; spondylolisthesis; deformity,5,False,False
+PHY-0093,Dr. Riley Ahmed 93,Riverside Brain and Spine,Spine,Children's hospital,2026-05-01,2026-04-10,0,1,0,0,1,Conference list,revision surgery; minimally invasive spine; deformity,5,True,False
+PHY-0094,Dr. Jamie Haddad 94,Pacific Academic Medical Center,Spine,Community,2026-04-18,2026-05-07,1,1,0,0,5,Peer nomination,deformity; minimally invasive spine; revision surgery,8,False,False
+PHY-0095,Dr. Alex Thomas 95,Crescent Health,Spine,Academic,2026-04-25,2026-05-09,1,1,0,1,1,Institution champion,spondylolisthesis; minimally invasive spine; revision surgery,8,False,False
+PHY-0096,Dr. Iris Lee 96,Midtown University Hospital,Spine,Community,2026-04-01,2026-04-24,0,1,0,0,1,Peer nomination,revision surgery; minimally invasive spine; navigation,6,False,False
+PHY-0097,Dr. Alex Haddad 97,South Bay Medical School,Spine,Children's hospital,2026-03-31,2026-05-14,1,4,0,1,6,Founding invite,minimally invasive spine; deformity; spondylolisthesis,7,True,False
+PHY-0098,Dr. Rowan Lopez 98,Northview Medical Center,Spine,Academic,2026-03-31,2026-03-22,0,1,0,1,1,Peer nomination,navigation; minimally invasive spine; deformity,7,False,False
+PHY-0099,Dr. Leah Shah 99,Frontier Trauma Center,Spine,Private practice,2026-04-28,2026-05-23,1,5,0,0,4,Peer nomination,minimally invasive spine; revision surgery; deformity,7,False,False
+PHY-0100,Dr. Marcus Williams 100,Riverside Brain and Spine,Spine,Hybrid academic-community,2026-04-07,2026-05-28,0,4,0,0,3,Conference list,deformity; navigation; revision surgery,8,False,False
+PHY-0101,Dr. Maya Singh 101,Piedmont Neurosurgical Associates,Spine,Children's hospital,2026-04-20,2026-05-17,4,5,0,0,2,Conference list,deformity; navigation; spondylolisthesis,6,False,True
+PHY-0102,Dr. Quinn Okafor 102,Lakefront Neuroscience Institute,Spine,Academic,2026-04-15,2026-04-02,0,3,0,1,1,Peer nomination,deformity; revision surgery; minimally invasive spine,4,False,False
+PHY-0103,Dr. Alex Thomas 103,Northview Medical Center,Spine,Academic,2026-04-08,2026-03-29,0,4,0,1,1,Peer nomination,navigation; spondylolisthesis; minimally invasive spine,6,False,False
+PHY-0104,Dr. Reese Miller 104,Harborview Specialty Group,Spine,Community,2026-05-01,2026-05-31,1,4,0,0,4,Peer nomination,deformity; spondylolisthesis; navigation,6,False,False
+PHY-0105,Dr. Morgan Haddad 105,Pacific Academic Medical Center,Spine,Community,2026-03-29,2026-05-23,1,3,0,0,1,Institution champion,navigation; deformity; spondylolisthesis,6,False,False
+PHY-0106,Dr. Cameron Ahmed 106,South Bay Medical School,Spine,Community,2026-04-12,2026-05-27,1,5,5,3,5,Conference list,revision surgery; navigation; deformity,6,False,True
+PHY-0107,Dr. Nina Williams 107,Riverside Brain and Spine,Spine,Private practice,2026-04-19,2026-03-18,0,5,0,0,4,Institution champion,revision surgery; deformity; navigation,7,False,False
+PHY-0108,Dr. Maya Garcia 108,Harborview Specialty Group,Spine,Hybrid academic-community,2026-04-07,2026-05-13,4,6,0,0,3,Institution champion,deformity; minimally invasive spine; navigation,8,False,False
+PHY-0109,Dr. Cameron Garcia 109,Midtown University Hospital,Spine,Children's hospital,2026-03-30,2026-05-14,2,4,0,1,5,Conference list,revision surgery; spondylolisthesis; navigation,6,False,False
+PHY-0110,Dr. Nina Miller 110,Great Lakes Children's Hospital,Spine,Community,2026-04-15,2026-05-09,3,3,0,1,3,Conference list,minimally invasive spine; spondylolisthesis; navigation,6,False,False
+PHY-0111,Dr. Reese Thomas 111,Crescent Health,Spine,Hybrid academic-community,2026-03-30,2026-05-29,3,5,0,1,1,Founding invite,revision surgery; spondylolisthesis; navigation,5,False,False
+PHY-0112,Dr. Riley Patel 112,Great Lakes Children's Hospital,Spine,Hybrid academic-community,2026-04-07,2026-04-19,0,5,4,3,3,Peer nomination,spondylolisthesis; deformity; revision surgery,5,False,True
+PHY-0113,Dr. Theo Chen 113,Midtown University Hospital,Spine,Children's hospital,2026-04-22,2026-05-29,2,2,0,1,6,Institution champion,navigation; minimally invasive spine; revision surgery,7,False,False
+PHY-0114,Dr. Leah Kapoor 114,Great Lakes Children's Hospital,Spine,Children's hospital,2026-04-25,2026-05-28,3,6,0,1,1,Founding invite,revision surgery; navigation; minimally invasive spine,8,False,False
+PHY-0115,Dr. Owen Lee 115,Harborview Specialty Group,Spine,Children's hospital,2026-04-01,2026-04-24,0,2,3,0,3,Founding invite,navigation; minimally invasive spine; deformity,7,True,True
+PHY-0116,Dr. Theo Wilson 116,Northview Medical Center,Spine,Community,2026-04-10,2026-05-23,2,3,0,0,5,Founding invite,revision surgery; navigation; spondylolisthesis,7,False,False
+PHY-0117,Dr. Quinn Nguyen 117,Midtown University Hospital,Spine,Children's hospital,2026-04-24,2026-05-11,1,4,0,1,3,Institution champion,revision surgery; navigation; spondylolisthesis,6,False,False
+PHY-0118,Dr. Morgan Chen 118,Great Lakes Children's Hospital,Spine,Private practice,2026-04-21,2026-03-25,0,4,0,0,1,Conference list,revision surgery; deformity; navigation,4,False,False
+PHY-0119,Dr. Priya Singh 119,Piedmont Neurosurgical Associates,Pediatric,Private practice,2026-04-30,2026-05-17,1,5,5,3,5,Conference list,hydrocephalus; chiari; epilepsy surgery,7,False,False
+PHY-0120,Dr. Nina Chen 120,Summit Regional,Pediatric,Children's hospital,2026-04-22,2026-05-23,0,6,0,0,6,Institution champion,epilepsy surgery; hydrocephalus; chiari,6,False,False
+PHY-0121,Dr. Jamie Johnson 121,Midtown University Hospital,Pediatric,Private practice,2026-04-08,2026-05-10,1,5,0,0,5,Peer nomination,epilepsy surgery; craniosynostosis; pediatric tumor,8,False,False
+PHY-0122,Dr. Jamie Okafor 122,Summit Regional,Pediatric,Hybrid academic-community,2026-04-26,2026-05-05,1,1,0,1,4,Founding invite,craniosynostosis; epilepsy surgery; chiari,5,False,True
+PHY-0123,Dr. Jordan Haddad 123,Piedmont Neurosurgical Associates,Pediatric,Hybrid academic-community,2026-03-30,2026-05-09,1,2,0,0,1,Conference list,hydrocephalus; craniosynostosis; pediatric tumor,7,False,False
+PHY-0124,Dr. Alex Williams 124,Northview Medical Center,Pediatric,Private practice,2026-04-22,2026-05-10,1,6,2,3,4,Institution champion,epilepsy surgery; craniosynostosis; chiari,9,True,True
+PHY-0125,Dr. Alex Haddad 125,Midtown University Hospital,Pediatric,Private practice,2026-04-03,2026-05-21,1,2,0,0,2,Peer nomination,chiari; epilepsy surgery; hydrocephalus,8,False,False
+PHY-0126,Dr. Taylor Brown 126,Pacific Academic Medical Center,Pediatric,Academic,2026-03-30,2026-04-29,0,5,0,0,0,Conference list,craniosynostosis; pediatric tumor; chiari,5,False,False
+PHY-0127,Dr. Drew Garcia 127,Summit Regional,Pediatric,Academic,2026-04-20,2026-05-08,2,3,5,0,5,Institution champion,epilepsy surgery; craniosynostosis; chiari,8,False,True
+PHY-0128,Dr. Reese Miller 128,Great Lakes Children's Hospital,Pediatric,Children's hospital,2026-04-04,2026-05-19,3,3,0,1,6,Conference list,chiari; pediatric tumor; craniosynostosis,6,False,False
+PHY-0129,Dr. Riley Santos 129,Pacific Academic Medical Center,Pediatric,Hybrid academic-community,2026-04-09,2026-05-29,0,4,0,0,3,Conference list,pediatric tumor; chiari; craniosynostosis,7,False,False
+PHY-0130,Dr. Elena Thomas 130,Midtown University Hospital,Pediatric,Private practice,2026-04-30,2026-04-16,0,4,0,0,6,Founding invite,craniosynostosis; epilepsy surgery; pediatric tumor,9,False,False
+PHY-0131,Dr. Priya Brown 131,Pacific Academic Medical Center,Pediatric,Academic,2026-04-03,2026-05-29,1,6,2,3,0,Founding invite,craniosynostosis; hydrocephalus; chiari,6,True,False
+PHY-0132,Dr. Priya Okafor 132,Crescent Health,Pediatric,Hybrid academic-community,2026-03-31,2026-05-06,1,3,4,2,2,Institution champion,craniosynostosis; hydrocephalus; chiari,7,True,False
+PHY-0133,Dr. Leah Chen 133,Lakefront Neuroscience Institute,Pediatric,Children's hospital,2026-04-09,2026-05-03,0,3,0,1,0,Founding invite,pediatric tumor; hydrocephalus; epilepsy surgery,7,False,False
+PHY-0134,Dr. Marcus Thomas 134,Summit Regional,Pediatric,Academic,2026-04-29,2026-05-30,2,4,0,0,1,Conference list,craniosynostosis; epilepsy surgery; pediatric tumor,6,True,False
+PHY-0135,Dr. Quinn Wilson 135,Harborview Specialty Group,Pediatric,Private practice,2026-04-12,2026-05-29,4,5,0,0,6,Founding invite,pediatric tumor; craniosynostosis; epilepsy surgery,4,True,False
+PHY-0136,Dr. Avery Lee 136,Summit Regional,Pediatric,Children's hospital,2026-04-02,2026-05-12,1,2,0,1,4,Institution champion,epilepsy surgery; chiari; craniosynostosis,7,False,False
+PHY-0137,Dr. Reese Okafor 137,Harborview Specialty Group,Pediatric,Hybrid academic-community,2026-04-09,2026-04-24,0,2,0,1,0,Founding invite,craniosynostosis; hydrocephalus; chiari,8,False,False
+PHY-0138,Dr. Avery Rivera 138,Pacific Academic Medical Center,Pediatric,Private practice,2026-04-28,2026-05-14,2,6,0,1,6,Institution champion,epilepsy surgery; chiari; hydrocephalus,7,True,False
+PHY-0139,Dr. Reese Shah 139,Summit Regional,Pediatric,Children's hospital,2026-04-24,2026-05-10,0,0,0,0,3,Conference list,chiari; craniosynostosis; hydrocephalus,6,True,False
+PHY-0140,Dr. Riley Shah 140,Northview Medical Center,Pediatric,Children's hospital,2026-04-12,2026-05-12,4,6,0,1,6,Conference list,craniosynostosis; chiari; hydrocephalus,7,False,False
+PHY-0141,Dr. Cameron Garcia 141,Summit Regional,Pediatric,Children's hospital,2026-04-18,2026-05-06,0,2,0,1,2,Institution champion,chiari; pediatric tumor; hydrocephalus,5,False,False
+PHY-0142,Dr. Iris Rivera 142,Harborview Specialty Group,Pediatric,Children's hospital,2026-04-25,2026-05-09,4,6,4,2,1,Conference list,craniosynostosis; chiari; epilepsy surgery,9,False,False
+PHY-0143,Dr. Priya Singh 143,Great Lakes Children's Hospital,Pediatric,Academic,2026-04-10,2026-03-31,0,5,0,0,0,Peer nomination,epilepsy surgery; chiari; pediatric tumor,6,False,True
+PHY-0144,Dr. Morgan Williams 144,Crescent Health,Pediatric,Private practice,2026-03-31,2026-05-21,1,5,0,0,3,Conference list,chiari; hydrocephalus; epilepsy surgery,6,False,False
+PHY-0145,Dr. Rowan Rivera 145,Lakefront Neuroscience Institute,Pediatric,Hybrid academic-community,2026-04-11,2026-05-28,0,2,0,1,3,Peer nomination,chiari; hydrocephalus; craniosynostosis,6,True,False
+PHY-0146,Dr. Morgan Roberts 146,Midtown University Hospital,Pediatric,Hybrid academic-community,2026-03-31,2026-05-17,0,1,0,0,2,Institution champion,hydrocephalus; pediatric tumor; chiari,7,False,False
+PHY-0147,Dr. Marcus Singh 147,Harborview Specialty Group,Functional,Academic,2026-04-20,2026-04-11,0,1,4,2,6,Founding invite,DBS; epilepsy; neuromodulation,5,False,True
+PHY-0148,Dr. Cameron Ahmed 148,Harborview Specialty Group,Functional,Private practice,2026-04-26,2026-05-04,2,4,0,1,6,Institution champion,neuromodulation; movement disorders; pain,6,False,False
+PHY-0149,Dr. Morgan Nguyen 149,Summit Regional,Functional,Academic,2026-04-22,2026-05-13,1,3,0,0,4,Institution champion,DBS; epilepsy; neuromodulation,6,False,False
+PHY-0150,Dr. Sam Brown 150,Frontier Trauma Center,Functional,Academic,2026-04-11,2026-03-30,0,0,0,1,1,Peer nomination,movement disorders; epilepsy; DBS,7,False,False
+PHY-0151,Dr. Casey Rivera 151,Frontier Trauma Center,Functional,Academic,2026-04-19,2026-05-16,1,3,0,0,2,Peer nomination,neuromodulation; pain; epilepsy,6,False,False
+PHY-0152,Dr. Jordan Brown 152,Great Lakes Children's Hospital,Functional,Hybrid academic-community,2026-04-06,2026-04-27,0,0,0,0,2,Founding invite,pain; movement disorders; neuromodulation,6,False,False
+PHY-0153,Dr. Marcus Miller 153,South Bay Medical School,Functional,Private practice,2026-04-06,2026-05-28,1,2,0,0,6,Peer nomination,epilepsy; pain; movement disorders,7,False,False
+PHY-0154,Dr. Noah Johnson 154,Midtown University Hospital,Functional,Children's hospital,2026-04-30,2026-04-24,0,2,0,0,5,Peer nomination,movement disorders; pain; neuromodulation,5,False,False
+PHY-0155,Dr. Maya Rivera 155,Riverside Brain and Spine,Functional,Academic,2026-04-08,2026-05-13,1,5,0,1,5,Conference list,movement disorders; neuromodulation; epilepsy,5,False,False
+PHY-0156,Dr. Cameron Santos 156,Harborview Specialty Group,Functional,Hybrid academic-community,2026-04-02,2026-04-03,0,2,0,1,6,Conference list,movement disorders; DBS; pain,7,False,False
+PHY-0157,Dr. Leah Brown 157,Northview Medical Center,Functional,Academic,2026-04-23,2026-05-10,1,4,0,1,0,Institution champion,DBS; pain; neuromodulation,7,False,False
+PHY-0158,Dr. Leah Kim 158,Northview Medical Center,Functional,Children's hospital,2026-04-14,2026-05-23,3,4,3,3,5,Founding invite,DBS; movement disorders; neuromodulation,8,False,True
+PHY-0159,Dr. Iris Garcia 159,Lakefront Neuroscience Institute,Functional,Children's hospital,2026-04-25,2026-03-26,0,3,0,0,1,Institution champion,neuromodulation; DBS; pain,8,True,False
+PHY-0160,Dr. Priya Wilson 160,Northview Medical Center,Functional,Private practice,2026-04-23,2026-05-07,1,4,0,1,5,Peer nomination,epilepsy; pain; DBS,8,False,False
+PHY-0161,Dr. Marcus Haddad 161,Pacific Academic Medical Center,Functional,Children's hospital,2026-04-13,2026-05-29,1,2,0,0,2,Founding invite,DBS; epilepsy; pain,7,False,False
+PHY-0162,Dr. Cameron Shah 162,Riverside Brain and Spine,Functional,Academic,2026-04-18,2026-04-23,0,3,0,1,0,Peer nomination,epilepsy; pain; movement disorders,8,False,False
+PHY-0163,Dr. Rowan Miller 163,Great Lakes Children's Hospital,Functional,Hybrid academic-community,2026-04-03,2026-04-21,0,6,0,0,0,Founding invite,epilepsy; neuromodulation; movement disorders,7,False,False
+PHY-0164,Dr. Cameron Rivera 164,Riverside Brain and Spine,Functional,Private practice,2026-03-30,2026-05-15,1,5,0,0,2,Founding invite,neuromodulation; pain; movement disorders,7,False,False
+PHY-0165,Dr. Iris Singh 165,South Bay Medical School,Functional,Hybrid academic-community,2026-04-30,2026-05-19,2,3,0,0,3,Founding invite,pain; DBS; epilepsy,5,False,False
+PHY-0166,Dr. Priya Lopez 166,South Bay Medical School,Functional,Community,2026-04-23,2026-05-30,0,2,2,1,5,Conference list,epilepsy; neuromodulation; pain,7,False,True
+PHY-0167,Dr. Iris Wilson 167,Riverside Brain and Spine,Functional,Academic,2026-04-02,2026-05-23,1,4,0,1,0,Institution champion,pain; DBS; epilepsy,7,False,False
+PHY-0168,Dr. Jordan Thomas 168,Pacific Academic Medical Center,Functional,Children's hospital,2026-04-24,2026-05-31,0,1,5,0,4,Institution champion,DBS; pain; neuromodulation,6,True,True
+PHY-0169,Dr. Priya Roberts 169,Northview Medical Center,Functional,Hybrid academic-community,2026-04-19,2026-05-29,1,5,0,0,3,Founding invite,pain; movement disorders; DBS,8,False,False
+PHY-0170,Dr. Owen Nguyen 170,Piedmont Neurosurgical Associates,Functional,Community,2026-04-02,2026-05-22,3,4,2,1,1,Founding invite,pain; movement disorders; neuromodulation,5,False,True
+PHY-0171,Dr. Drew Lopez 171,Crescent Health,Functional,Children's hospital,2026-04-02,2026-05-31,0,0,0,0,5,Conference list,neuromodulation; movement disorders; DBS,9,False,False
+PHY-0172,Dr. Riley Lee 172,Harborview Specialty Group,Functional,Academic,2026-04-30,2026-05-08,1,4,0,0,1,Conference list,DBS; pain; movement disorders,8,False,False
+PHY-0173,Dr. Riley Wilson 173,Lakefront Neuroscience Institute,Trauma,Hybrid academic-community,2026-04-27,2026-05-23,1,2,0,1,3,Conference list,decompressive craniectomy; TBI; spine trauma,5,False,False
+PHY-0174,Dr. Iris Ahmed 174,Northview Medical Center,Trauma,Hybrid academic-community,2026-04-13,2026-05-29,1,2,0,0,5,Peer nomination,decompressive craniectomy; ICU; spine trauma,7,False,False
+PHY-0175,Dr. Elena Kapoor 175,Crescent Health,Trauma,Academic,2026-04-04,2026-05-26,3,3,0,0,0,Founding invite,TBI; spine trauma; decompressive craniectomy,8,False,False
+PHY-0176,Dr. Drew Lee 176,Piedmont Neurosurgical Associates,Trauma,Hybrid academic-community,2026-04-28,2026-04-28,0,6,0,1,0,Founding invite,TBI; triage; spine trauma,7,False,True
+PHY-0177,Dr. Noah Singh 177,Midtown University Hospital,Trauma,Community,2026-04-20,2026-05-19,1,2,0,1,2,Institution champion,spine trauma; TBI; decompressive craniectomy,6,False,False
+PHY-0178,Dr. Cameron Okafor 178,Harborview Specialty Group,Trauma,Hybrid academic-community,2026-03-31,2026-05-16,1,2,0,0,3,Conference list,TBI; triage; decompressive craniectomy,6,False,False
+PHY-0179,Dr. Quinn Patel 179,Summit Regional,Trauma,Academic,2026-04-03,2026-05-26,1,5,0,1,6,Peer nomination,TBI; ICU; spine trauma,6,False,False
+PHY-0180,Dr. Casey Kim 180,Crescent Health,Trauma,Private practice,2026-04-13,2026-05-03,0,6,0,1,4,Founding invite,triage; spine trauma; decompressive craniectomy,6,False,False
+PHY-0181,Dr. Nina Chen 181,Lakefront Neuroscience Institute,Trauma,Academic,2026-04-19,2026-05-07,0,4,0,0,0,Institution champion,spine trauma; ICU; TBI,8,False,True
+PHY-0182,Dr. Jamie Rivera 182,Pacific Academic Medical Center,Trauma,Children's hospital,2026-04-27,2026-05-13,1,3,2,2,2,Peer nomination,decompressive craniectomy; TBI; ICU,6,False,False
+PHY-0183,Dr. Noah Wilson 183,Midtown University Hospital,Trauma,Children's hospital,2026-04-14,2026-05-26,1,6,0,1,1,Peer nomination,triage; ICU; TBI,6,False,False
+PHY-0184,Dr. Marcus Johnson 184,Piedmont Neurosurgical Associates,Trauma,Hybrid academic-community,2026-04-12,2026-04-21,0,5,0,0,1,Conference list,triage; decompressive craniectomy; ICU,3,False,False
+PHY-0185,Dr. Drew Nguyen 185,South Bay Medical School,Trauma,Academic,2026-04-11,2026-04-19,0,2,0,0,5,Founding invite,spine trauma; TBI; decompressive craniectomy,7,False,False
+PHY-0186,Dr. Leah Roberts 186,Crescent Health,Trauma,Hybrid academic-community,2026-04-05,2026-05-19,1,1,0,0,2,Founding invite,TBI; spine trauma; ICU,6,False,False
+PHY-0187,Dr. Owen Ahmed 187,Piedmont Neurosurgical Associates,Trauma,Academic,2026-04-06,2026-05-26,2,3,0,1,1,Founding invite,TBI; triage; decompressive craniectomy,7,False,False
+PHY-0188,Dr. Cameron Wilson 188,Great Lakes Children's Hospital,Trauma,Children's hospital,2026-04-24,2026-05-22,1,1,0,1,0,Institution champion,decompressive craniectomy; TBI; spine trauma,6,True,False
+PHY-0189,Dr. Alex Rivera 189,Piedmont Neurosurgical Associates,Trauma,Academic,2026-04-14,2026-05-31,1,4,0,1,3,Conference list,decompressive craniectomy; triage; ICU,7,False,False
+PHY-0190,Dr. Marcus Chen 190,Midtown University Hospital,Trauma,Academic,2026-04-28,2026-05-17,1,6,4,2,6,Institution champion,ICU; decompressive craniectomy; spine trauma,7,False,False
+PHY-0191,Dr. Quinn Thomas 191,Summit Regional,Trauma,Academic,2026-04-08,2026-05-18,1,6,0,0,4,Peer nomination,triage; spine trauma; ICU,7,False,False
+PHY-0192,Dr. Riley Ahmed 192,Summit Regional,Trauma,Community,2026-04-29,2026-05-21,0,0,4,3,4,Institution champion,spine trauma; decompressive craniectomy; ICU,7,False,False
+PHY-0193,Dr. Riley Okafor 193,Frontier Trauma Center,Trauma,Private practice,2026-04-27,2026-03-26,0,0,0,0,6,Conference list,spine trauma; TBI; decompressive craniectomy,7,False,False
+PHY-0194,Dr. Cameron Garcia 194,South Bay Medical School,Trauma,Hybrid academic-community,2026-04-30,2026-05-19,1,6,3,3,2,Conference list,decompressive craniectomy; spine trauma; TBI,4,True,False
+PHY-0195,Dr. Alex Brown 195,Pacific Academic Medical Center,Trauma,Community,2026-04-07,2026-05-04,1,5,0,0,1,Institution champion,TBI; decompressive craniectomy; triage,6,False,False
+PHY-0196,Dr. Priya Haddad 196,Midtown University Hospital,Trauma,Private practice,2026-05-02,2026-05-11,0,1,0,0,6,Peer nomination,TBI; ICU; spine trauma,8,False,False
+PHY-0197,Dr. Cameron Lee 197,Lakefront Neuroscience Institute,Trauma,Academic,2026-04-18,2026-05-23,1,3,0,1,4,Institution champion,ICU; spine trauma; triage,7,False,False
+PHY-0198,Dr. Cameron Chen 198,Midtown University Hospital,Trauma,Private practice,2026-04-20,2026-05-09,3,4,0,0,5,Peer nomination,TBI; ICU; triage,8,False,False
+PHY-0199,Dr. Reese Ahmed 199,Summit Regional,Trauma,Community,2026-04-06,2026-05-11,4,5,2,2,3,Conference list,decompressive craniectomy; TBI; spine trauma,6,False,False
+PHY-0200,Dr. Noah Johnson 200,Piedmont Neurosurgical Associates,Trauma,Academic,2026-04-12,2026-04-14,0,2,0,1,6,Conference list,triage; ICU; decompressive craniectomy,7,False,False
+PHY-0201,Dr. Cameron Roberts 201,Pacific Academic Medical Center,Trauma,Hybrid academic-community,2026-05-02,2026-05-15,1,6,0,1,2,Conference list,decompressive craniectomy; TBI; ICU,7,False,False
+PHY-0202,Dr. Jamie Lopez 202,Summit Regional,Trauma,Hybrid academic-community,2026-03-29,2026-05-03,0,1,0,1,0,Institution champion,triage; spine trauma; ICU,5,False,False
+PHY-0203,Dr. Quinn Shah 203,Harborview Specialty Group,Peripheral nerve,Community,2026-04-10,2026-04-19,0,2,0,1,3,Founding invite,nerve repair; brachial plexus; nerve transfer,3,False,False
+PHY-0204,Dr. Jordan Okafor 204,Midtown University Hospital,Peripheral nerve,Hybrid academic-community,2026-04-12,2026-05-04,2,5,0,1,1,Conference list,nerve transfer; entrapment; brachial plexus,6,False,False
+PHY-0205,Dr. Maya Williams 205,Crescent Health,Peripheral nerve,Hybrid academic-community,2026-04-23,2026-05-26,3,6,0,0,1,Institution champion,entrapment; nerve repair; nerve transfer,5,False,False
+PHY-0206,Dr. Noah Patel 206,Riverside Brain and Spine,Peripheral nerve,Hybrid academic-community,2026-04-19,2026-05-31,2,4,0,1,1,Founding invite,entrapment; brachial plexus; nerve repair,5,False,False
+PHY-0207,Dr. Noah Okafor 207,Pacific Academic Medical Center,Peripheral nerve,Children's hospital,2026-04-11,2026-05-22,2,3,0,0,6,Institution champion,nerve transfer; entrapment; brachial plexus,6,False,False
+PHY-0208,Dr. Reese Kapoor 208,Frontier Trauma Center,Peripheral nerve,Academic,2026-04-30,2026-05-20,4,6,0,0,5,Founding invite,nerve repair; nerve transfer; entrapment,5,True,True
+PHY-0209,Dr. Noah Lee 209,Northview Medical Center,Peripheral nerve,Community,2026-04-07,2026-04-01,0,5,0,0,5,Conference list,brachial plexus; pain; entrapment,4,False,False
+PHY-0210,Dr. Drew Williams 210,Great Lakes Children's Hospital,Peripheral nerve,Hybrid academic-community,2026-04-11,2026-05-18,0,5,0,1,2,Peer nomination,nerve transfer; brachial plexus; entrapment,4,True,False
+PHY-0211,Dr. Marcus Roberts 211,Piedmont Neurosurgical Associates,Peripheral nerve,Hybrid academic-community,2026-04-28,2026-05-31,3,3,0,0,2,Peer nomination,nerve repair; pain; nerve transfer,2,False,True
+PHY-0212,Dr. Morgan Johnson 212,Northview Medical Center,Peripheral nerve,Academic,2026-04-25,2026-04-15,0,5,0,0,2,Conference list,entrapment; nerve transfer; pain,6,False,False
+PHY-0213,Dr. Cameron Brown 213,Summit Regional,Peripheral nerve,Children's hospital,2026-04-03,2026-04-18,0,6,0,1,5,Peer nomination,brachial plexus; nerve repair; pain,7,True,False
+PHY-0214,Dr. Owen Haddad 214,Pacific Academic Medical Center,Peripheral nerve,Private practice,2026-05-02,2026-05-16,3,4,0,1,3,Founding invite,pain; nerve transfer; nerve repair,7,False,False
+PHY-0215,Dr. Sam Lopez 215,Great Lakes Children's Hospital,Peripheral nerve,Private practice,2026-04-27,2026-05-09,4,5,0,0,3,Conference list,pain; brachial plexus; entrapment,5,False,False
+PHY-0216,Dr. Taylor Thomas 216,Pacific Academic Medical Center,Peripheral nerve,Hybrid academic-community,2026-04-12,2026-03-28,0,2,2,0,4,Peer nomination,nerve transfer; pain; nerve repair,4,False,True
+PHY-0217,Dr. Maya Garcia 217,Lakefront Neuroscience Institute,Peripheral nerve,Children's hospital,2026-05-02,2026-03-19,0,0,0,1,3,Founding invite,nerve transfer; nerve repair; brachial plexus,5,True,False
+PHY-0218,Dr. Jamie Chen 218,Crescent Health,Peripheral nerve,Children's hospital,2026-04-12,2026-05-14,1,5,0,1,5,Conference list,brachial plexus; nerve transfer; pain,5,False,True
+PHY-0219,Dr. Morgan Chen 219,Midtown University Hospital,Peripheral nerve,Children's hospital,2026-04-25,2026-04-24,0,6,3,3,0,Conference list,pain; entrapment; nerve transfer,5,False,True
+PHY-0220,Dr. Noah Wilson 220,Lakefront Neuroscience Institute,Peripheral nerve,Children's hospital,2026-04-04,2026-05-18,0,5,0,0,3,Founding invite,nerve transfer; nerve repair; entrapment,5,False,True
+PHY-0221,Dr. Riley Johnson 221,Harborview Specialty Group,Peripheral nerve,Private practice,2026-04-13,2026-05-07,1,5,0,1,3,Peer nomination,brachial plexus; pain; entrapment,5,False,False
+PHY-0222,Dr. Elena Garcia 222,South Bay Medical School,Peripheral nerve,Private practice,2026-04-20,2026-05-08,3,4,0,0,4,Conference list,pain; entrapment; nerve transfer,8,False,False
+PHY-0223,Dr. Morgan Miller 223,Great Lakes Children's Hospital,Peripheral nerve,Children's hospital,2026-04-07,2026-05-26,4,6,0,1,6,Institution champion,pain; entrapment; nerve transfer,6,True,True
+PHY-0224,Dr. Jordan Shah 224,Crescent Health,Peripheral nerve,Private practice,2026-05-01,2026-05-11,0,2,0,1,0,Peer nomination,entrapment; pain; nerve repair,4,False,False
+PHY-0225,Dr. Rowan Roberts 225,Pacific Academic Medical Center,Skull base,Private practice,2026-04-30,2026-05-10,4,4,0,1,1,Institution champion,endoscopic skull base; pituitary; meningioma,8,False,False
+PHY-0226,Dr. Noah Rivera 226,Midtown University Hospital,Skull base,Hybrid academic-community,2026-04-01,2026-05-07,0,0,0,1,0,Institution champion,acoustic neuroma; pituitary; endoscopic skull base,5,False,False
+PHY-0227,Dr. Sam Ahmed 227,Northview Medical Center,Skull base,Private practice,2026-04-14,2026-05-09,3,6,4,2,0,Conference list,meningioma; endoscopic skull base; pituitary,4,False,False
+PHY-0228,Dr. Noah Garcia 228,Pacific Academic Medical Center,Skull base,Community,2026-04-15,2026-05-29,4,4,0,1,4,Founding invite,acoustic neuroma; meningioma; endoscopic skull base,6,True,False
+PHY-0229,Dr. Sam Haddad 229,Lakefront Neuroscience Institute,Skull base,Children's hospital,2026-04-17,2026-05-12,4,6,0,1,0,Conference list,meningioma; endoscopic skull base; acoustic neuroma,5,False,False
+PHY-0230,Dr. Taylor Santos 230,Riverside Brain and Spine,Skull base,Hybrid academic-community,2026-04-06,2026-05-28,1,1,0,0,4,Institution champion,meningioma; endoscopic skull base; acoustic neuroma,7,False,False
+PHY-0231,Dr. Casey Williams 231,Great Lakes Children's Hospital,Skull base,Academic,2026-04-19,2026-05-27,0,2,3,3,3,Institution champion,endoscopic skull base; cranial nerves; pituitary,6,True,False
+PHY-0232,Dr. Priya Johnson 232,Summit Regional,Skull base,Community,2026-04-28,2026-03-18,0,2,0,1,3,Institution champion,endoscopic skull base; cranial nerves; meningioma,6,False,True
+PHY-0233,Dr. Riley Shah 233,Riverside Brain and Spine,Skull base,Community,2026-05-03,2026-05-06,2,6,4,1,0,Founding invite,cranial nerves; acoustic neuroma; pituitary,8,False,False
+PHY-0234,Dr. Leah Lopez 234,Midtown University Hospital,Skull base,Hybrid academic-community,2026-04-22,2026-05-08,4,4,0,1,1,Founding invite,acoustic neuroma; meningioma; pituitary,7,False,False
+PHY-0235,Dr. Morgan Santos 235,South Bay Medical School,Skull base,Private practice,2026-04-02,2026-05-29,1,3,0,1,1,Peer nomination,acoustic neuroma; endoscopic skull base; meningioma,8,False,False
+PHY-0236,Dr. Rowan Kim 236,Northview Medical Center,Skull base,Community,2026-04-18,2026-05-27,1,2,0,1,2,Conference list,cranial nerves; acoustic neuroma; meningioma,8,False,False
+PHY-0237,Dr. Morgan Kim 237,Riverside Brain and Spine,Skull base,Private practice,2026-04-28,2026-05-07,1,3,0,0,4,Peer nomination,acoustic neuroma; pituitary; cranial nerves,7,True,True
+PHY-0238,Dr. Drew Chen 238,Great Lakes Children's Hospital,Skull base,Community,2026-03-30,2026-05-05,4,6,0,1,5,Peer nomination,cranial nerves; pituitary; acoustic neuroma,9,False,False
+PHY-0239,Dr. Priya Patel 239,Riverside Brain and Spine,Skull base,Hybrid academic-community,2026-04-23,2026-05-15,1,5,5,1,3,Peer nomination,endoscopic skull base; pituitary; meningioma,8,False,False
+PHY-0240,Dr. Taylor Williams 240,Pacific Academic Medical Center,Skull base,Hybrid academic-community,2026-05-01,2026-05-30,1,6,0,0,4,Conference list,meningioma; pituitary; endoscopic skull base,9,False,False
+PHY-0241,Dr. Reese Wilson 241,Great Lakes Children's Hospital,Skull base,Private practice,2026-04-22,2026-04-20,0,3,0,1,2,Founding invite,endoscopic skull base; acoustic neuroma; pituitary,6,False,False
+PHY-0242,Dr. Riley Brown 242,Midtown University Hospital,Skull base,Hybrid academic-community,2026-04-29,2026-05-16,1,5,0,1,1,Peer nomination,cranial nerves; endoscopic skull base; acoustic neuroma,7,False,False
+PHY-0243,Dr. Noah Thomas 243,Piedmont Neurosurgical Associates,Skull base,Hybrid academic-community,2026-04-23,2026-04-08,0,5,0,1,0,Peer nomination,acoustic neuroma; endoscopic skull base; meningioma,8,False,False
+PHY-0244,Dr. Marcus Lee 244,Northview Medical Center,Skull base,Community,2026-04-28,2026-05-23,4,4,2,3,4,Institution champion,meningioma; pituitary; acoustic neuroma,7,False,True
+PHY-0245,Dr. Theo Roberts 245,Pacific Academic Medical Center,Skull base,Children's hospital,2026-04-29,2026-05-08,0,1,0,1,3,Peer nomination,cranial nerves; acoustic neuroma; endoscopic skull base,7,False,False
+PHY-0246,Dr. Priya Johnson 246,Lakefront Neuroscience Institute,Skull base,Children's hospital,2026-04-25,2026-05-09,0,4,0,0,6,Institution champion,pituitary; endoscopic skull base; acoustic neuroma,7,False,False
+PHY-0247,Dr. Marcus Wilson 247,Lakefront Neuroscience Institute,Skull base,Children's hospital,2026-04-25,2026-05-06,4,5,0,1,6,Peer nomination,pituitary; cranial nerves; meningioma,7,False,False
+PHY-0248,Dr. Avery Haddad 248,Riverside Brain and Spine,Skull base,Hybrid academic-community,2026-04-13,2026-05-06,2,5,0,1,0,Peer nomination,endoscopic skull base; cranial nerves; acoustic neuroma,6,False,False
+PHY-0249,Dr. Cameron Santos 249,Harborview Specialty Group,Skull base,Private practice,2026-03-29,2026-05-20,4,5,0,0,2,Institution champion,cranial nerves; acoustic neuroma; pituitary,7,False,False
+PHY-0250,Dr. Priya Haddad 250,Pacific Academic Medical Center,Skull base,Private practice,2026-04-30,2026-04-04,0,1,0,1,5,Founding invite,meningioma; endoscopic skull base; pituitary,8,False,False
