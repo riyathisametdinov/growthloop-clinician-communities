@@ -4,6 +4,10 @@ GrowthLoop is a transparent growth-operations copilot for clinician communities.
 
 **Independent portfolio project. Synthetic data only. Not affiliated with any healthcare company. No clinical decision support.**
 
+## Live Demo
+
+Explore the interactive portfolio demo: [Open GrowthLoop](https://growthloop-clinician-communities.streamlit.app/)
+
 ## Overview
 
 GrowthLoop demonstrates an illustrative growth challenge for a synthetic neurosurgery community: how to identify where recurring member value is strongest, run focused community Rounds, invite relevant participants, and decide whether each loop should scale, iterate, or stop.
@@ -96,16 +100,6 @@ Do not add API keys to the public deployment unless you intentionally want to co
 - Plotly
 - pytest
 - Optional OpenAI API integration for local, explicit-click copy refinement
-
-## Screenshots
-
-Placeholder paths for future public screenshots:
-
-- `docs/screenshots/prioritize-subspecialties.png`
-- `docs/screenshots/build-target-audience.png`
-- `docs/screenshots/simulate-quarterly-growth.png`
-
-Screenshots are not included unless intentionally added to this sanitized repository.
 
 ## Disclaimer
 
